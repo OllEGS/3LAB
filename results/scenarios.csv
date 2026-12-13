@@ -1,0 +1,4 @@
+﻿scenario,budget,required_savings,transfer_capacity,closed,spent,savings,recovered,formulation,variables,rows_excluding_bounds,lp_status,milp_status,lp_loss,milp_loss,integrality_gap,integrality_gap_percent,mip_dual_bound_end,mip_end_gap,mip_nodes,repeats,lp_median_ms,milp_median_ms
+base,350,235,300,"T01, T07, T09, T11",284.0,248.0,180.0,tight,24,15,optimal,optimal,459.625,545.0,85.375,15.6651376146789,545.0,0.0,1,11,1.66634,3.912141
+shortage,280,235,300,"T02, T04, T11",267.99999999999994,235.99999999999994,184.99999999999994,tight,24,15,optimal,optimal,459.625,614.9999999999999,155.3749999999999,25.26422764227641,614.9999999999999,0.0,1,11,2.694151,9.389595
+stress,280,255,170,"T06, T07, T09, T11",272.0,260.0,170.0,tight,24,15,optimal,optimal,521.125,700.0,178.875,25.553571428571427,700.0,0.0,1,11,2.056994,3.692577

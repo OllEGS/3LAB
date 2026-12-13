@@ -1,0 +1,120 @@
+{
+  "variant": 18,
+  "student_number": 23,
+  "group_index": 0,
+  "year_code": 26,
+  "seed": 10023,
+  "stores": [
+    {
+      "id": "T01",
+      "revenue": 185,
+      "savings": 32,
+      "closure_cost": 68,
+      "transfer_limit": 45
+    },
+    {
+      "id": "T02",
+      "revenue": 310,
+      "savings": 80,
+      "closure_cost": 100,
+      "transfer_limit": 80
+    },
+    {
+      "id": "T03",
+      "revenue": 320,
+      "savings": 56,
+      "closure_cost": 92,
+      "transfer_limit": 75
+    },
+    {
+      "id": "T04",
+      "revenue": 325,
+      "savings": 80,
+      "closure_cost": 116,
+      "transfer_limit": 70
+    },
+    {
+      "id": "T05",
+      "revenue": 365,
+      "savings": 44,
+      "closure_cost": 100,
+      "transfer_limit": 75
+    },
+    {
+      "id": "T06",
+      "revenue": 330,
+      "savings": 44,
+      "closure_cost": 56,
+      "transfer_limit": 75
+    },
+    {
+      "id": "T07",
+      "revenue": 180,
+      "savings": 76,
+      "closure_cost": 116,
+      "transfer_limit": 35
+    },
+    {
+      "id": "T08",
+      "revenue": 345,
+      "savings": 44,
+      "closure_cost": 116,
+      "transfer_limit": 105
+    },
+    {
+      "id": "T09",
+      "revenue": 195,
+      "savings": 64,
+      "closure_cost": 48,
+      "transfer_limit": 65
+    },
+    {
+      "id": "T10",
+      "revenue": 315,
+      "savings": 44,
+      "closure_cost": 132,
+      "transfer_limit": 125
+    },
+    {
+      "id": "T11",
+      "revenue": 165,
+      "savings": 76,
+      "closure_cost": 52,
+      "transfer_limit": 35
+    },
+    {
+      "id": "T12",
+      "revenue": 370,
+      "savings": 64,
+      "closure_cost": 108,
+      "transfer_limit": 140
+    }
+  ],
+  "scale_sizes": [
+    12,
+    24,
+    48,
+    96
+  ],
+  "loose_multiplier": 10000,
+  "scenarios": [
+    {
+      "name": "base",
+      "budget": 350,
+      "required_savings": 235,
+      "transfer_capacity": 300
+    },
+    {
+      "name": "shortage",
+      "budget": 280,
+      "required_savings": 235,
+      "transfer_capacity": 300
+    },
+    {
+      "name": "stress",
+      "budget": 280,
+      "required_savings": 255,
+      "transfer_capacity": 170
+    }
+  ]
+}

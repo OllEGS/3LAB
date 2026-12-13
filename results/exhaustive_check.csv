@@ -1,0 +1,4 @@
+﻿scenario,all_subsets,feasible_subsets,optimal_subsets,enumerated_loss,milp_loss
+base,4096,89,1,545.0,545.0
+shortage,4096,8,1,615.0,614.9999999999999
+stress,4096,3,1,700.0,700.0

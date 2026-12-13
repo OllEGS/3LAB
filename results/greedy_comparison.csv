@@ -1,0 +1,4 @@
+﻿scenario,feasible,closed,spent,savings,recovered,loss,gap,gap_percent,greedy_median_ms,milp_median_ms,repeats
+base,True,"T02, T07, T09, T11",316.0,296.0,215.0,635.0,90.0,16.513761467889907,0.031797,3.912141,11
+shortage,True,"T06, T07, T09, T11",272.0,260.0,210.0,660.0,45.000000000000114,7.317073170731726,0.030235,9.389595,11
+stress,True,"T06, T07, T09, T11",272.0,260.0,170.0,700.0,0.0,0.0,0.031206,3.692577,11

@@ -1,0 +1,4 @@
+﻿formulation,variables,rows_excluding_bounds,lp_status,milp_status,lp_loss,milp_loss,integrality_gap,integrality_gap_percent,mip_dual_bound_end,mip_end_gap,mip_nodes,repeats,lp_median_ms,milp_median_ms,largest_m,max_violation_of_tight_link_in_lp
+tight,24,15,optimal,optimal,459.625,545.0,85.375,15.6651376146789,545.0,0.0,1,11,1.66634,3.912141,140.0,-0.0
+loose,24,15,optimal,optimal,313.62640357142857,545.0,231.37359642857143,42.453870904325036,545.0,0.0,1,11,2.289897,4.233424,1400000.0,69.9965
+aggregate,13,3,optimal,optimal,459.625,545.0,85.375,15.6651376146789,545.0,0.0,1,11,1.572602,3.069113,,0.0

@@ -1,0 +1,674 @@
+[
+  {
+    "id": "T01",
+    "revenue": 185,
+    "savings": 32,
+    "closure_cost": 68,
+    "transfer_limit": 45
+  },
+  {
+    "id": "T02",
+    "revenue": 310,
+    "savings": 80,
+    "closure_cost": 100,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T03",
+    "revenue": 320,
+    "savings": 56,
+    "closure_cost": 92,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T04",
+    "revenue": 325,
+    "savings": 80,
+    "closure_cost": 116,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T05",
+    "revenue": 365,
+    "savings": 44,
+    "closure_cost": 100,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T06",
+    "revenue": 330,
+    "savings": 44,
+    "closure_cost": 56,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T07",
+    "revenue": 180,
+    "savings": 76,
+    "closure_cost": 116,
+    "transfer_limit": 35
+  },
+  {
+    "id": "T08",
+    "revenue": 345,
+    "savings": 44,
+    "closure_cost": 116,
+    "transfer_limit": 105
+  },
+  {
+    "id": "T09",
+    "revenue": 195,
+    "savings": 64,
+    "closure_cost": 48,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T10",
+    "revenue": 315,
+    "savings": 44,
+    "closure_cost": 132,
+    "transfer_limit": 125
+  },
+  {
+    "id": "T11",
+    "revenue": 165,
+    "savings": 76,
+    "closure_cost": 52,
+    "transfer_limit": 35
+  },
+  {
+    "id": "T12",
+    "revenue": 370,
+    "savings": 64,
+    "closure_cost": 108,
+    "transfer_limit": 140
+  },
+  {
+    "id": "T13",
+    "revenue": 245,
+    "savings": 40,
+    "closure_cost": 72,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T14",
+    "revenue": 330,
+    "savings": 36,
+    "closure_cost": 116,
+    "transfer_limit": 115
+  },
+  {
+    "id": "T15",
+    "revenue": 295,
+    "savings": 80,
+    "closure_cost": 44,
+    "transfer_limit": 120
+  },
+  {
+    "id": "T16",
+    "revenue": 240,
+    "savings": 72,
+    "closure_cost": 140,
+    "transfer_limit": 45
+  },
+  {
+    "id": "T17",
+    "revenue": 235,
+    "savings": 36,
+    "closure_cost": 64,
+    "transfer_limit": 85
+  },
+  {
+    "id": "T18",
+    "revenue": 160,
+    "savings": 60,
+    "closure_cost": 88,
+    "transfer_limit": 40
+  },
+  {
+    "id": "T19",
+    "revenue": 280,
+    "savings": 60,
+    "closure_cost": 124,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T20",
+    "revenue": 260,
+    "savings": 80,
+    "closure_cost": 48,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T21",
+    "revenue": 240,
+    "savings": 52,
+    "closure_cost": 136,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T22",
+    "revenue": 260,
+    "savings": 32,
+    "closure_cost": 96,
+    "transfer_limit": 105
+  },
+  {
+    "id": "T23",
+    "revenue": 195,
+    "savings": 48,
+    "closure_cost": 64,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T24",
+    "revenue": 385,
+    "savings": 32,
+    "closure_cost": 48,
+    "transfer_limit": 160
+  },
+  {
+    "id": "T25",
+    "revenue": 180,
+    "savings": 68,
+    "closure_cost": 80,
+    "transfer_limit": 40
+  },
+  {
+    "id": "T26",
+    "revenue": 285,
+    "savings": 68,
+    "closure_cost": 64,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T27",
+    "revenue": 380,
+    "savings": 68,
+    "closure_cost": 72,
+    "transfer_limit": 115
+  },
+  {
+    "id": "T28",
+    "revenue": 285,
+    "savings": 48,
+    "closure_cost": 112,
+    "transfer_limit": 105
+  },
+  {
+    "id": "T29",
+    "revenue": 350,
+    "savings": 44,
+    "closure_cost": 104,
+    "transfer_limit": 145
+  },
+  {
+    "id": "T30",
+    "revenue": 185,
+    "savings": 52,
+    "closure_cost": 124,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T31",
+    "revenue": 350,
+    "savings": 80,
+    "closure_cost": 120,
+    "transfer_limit": 125
+  },
+  {
+    "id": "T32",
+    "revenue": 225,
+    "savings": 56,
+    "closure_cost": 80,
+    "transfer_limit": 90
+  },
+  {
+    "id": "T33",
+    "revenue": 345,
+    "savings": 40,
+    "closure_cost": 108,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T34",
+    "revenue": 160,
+    "savings": 40,
+    "closure_cost": 132,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T35",
+    "revenue": 385,
+    "savings": 68,
+    "closure_cost": 48,
+    "transfer_limit": 95
+  },
+  {
+    "id": "T36",
+    "revenue": 180,
+    "savings": 32,
+    "closure_cost": 72,
+    "transfer_limit": 45
+  },
+  {
+    "id": "T37",
+    "revenue": 300,
+    "savings": 36,
+    "closure_cost": 104,
+    "transfer_limit": 95
+  },
+  {
+    "id": "T38",
+    "revenue": 370,
+    "savings": 64,
+    "closure_cost": 140,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T39",
+    "revenue": 160,
+    "savings": 80,
+    "closure_cost": 124,
+    "transfer_limit": 55
+  },
+  {
+    "id": "T40",
+    "revenue": 245,
+    "savings": 40,
+    "closure_cost": 48,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T41",
+    "revenue": 325,
+    "savings": 68,
+    "closure_cost": 140,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T42",
+    "revenue": 380,
+    "savings": 32,
+    "closure_cost": 96,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T43",
+    "revenue": 185,
+    "savings": 76,
+    "closure_cost": 100,
+    "transfer_limit": 45
+  },
+  {
+    "id": "T44",
+    "revenue": 315,
+    "savings": 72,
+    "closure_cost": 104,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T45",
+    "revenue": 245,
+    "savings": 36,
+    "closure_cost": 48,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T46",
+    "revenue": 280,
+    "savings": 60,
+    "closure_cost": 120,
+    "transfer_limit": 115
+  },
+  {
+    "id": "T47",
+    "revenue": 165,
+    "savings": 60,
+    "closure_cost": 96,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T48",
+    "revenue": 215,
+    "savings": 72,
+    "closure_cost": 96,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T49",
+    "revenue": 200,
+    "savings": 48,
+    "closure_cost": 116,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T50",
+    "revenue": 240,
+    "savings": 68,
+    "closure_cost": 44,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T51",
+    "revenue": 340,
+    "savings": 32,
+    "closure_cost": 120,
+    "transfer_limit": 90
+  },
+  {
+    "id": "T52",
+    "revenue": 305,
+    "savings": 60,
+    "closure_cost": 112,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T53",
+    "revenue": 195,
+    "savings": 80,
+    "closure_cost": 68,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T54",
+    "revenue": 215,
+    "savings": 80,
+    "closure_cost": 124,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T55",
+    "revenue": 240,
+    "savings": 52,
+    "closure_cost": 64,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T56",
+    "revenue": 200,
+    "savings": 80,
+    "closure_cost": 136,
+    "transfer_limit": 85
+  },
+  {
+    "id": "T57",
+    "revenue": 310,
+    "savings": 68,
+    "closure_cost": 100,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T58",
+    "revenue": 240,
+    "savings": 56,
+    "closure_cost": 56,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T59",
+    "revenue": 355,
+    "savings": 80,
+    "closure_cost": 48,
+    "transfer_limit": 150
+  },
+  {
+    "id": "T60",
+    "revenue": 350,
+    "savings": 64,
+    "closure_cost": 132,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T61",
+    "revenue": 275,
+    "savings": 68,
+    "closure_cost": 48,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T62",
+    "revenue": 210,
+    "savings": 76,
+    "closure_cost": 104,
+    "transfer_limit": 55
+  },
+  {
+    "id": "T63",
+    "revenue": 310,
+    "savings": 52,
+    "closure_cost": 72,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T64",
+    "revenue": 225,
+    "savings": 52,
+    "closure_cost": 140,
+    "transfer_limit": 85
+  },
+  {
+    "id": "T65",
+    "revenue": 295,
+    "savings": 56,
+    "closure_cost": 128,
+    "transfer_limit": 120
+  },
+  {
+    "id": "T66",
+    "revenue": 265,
+    "savings": 72,
+    "closure_cost": 52,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T67",
+    "revenue": 265,
+    "savings": 60,
+    "closure_cost": 140,
+    "transfer_limit": 85
+  },
+  {
+    "id": "T68",
+    "revenue": 360,
+    "savings": 32,
+    "closure_cost": 116,
+    "transfer_limit": 140
+  },
+  {
+    "id": "T69",
+    "revenue": 215,
+    "savings": 56,
+    "closure_cost": 68,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T70",
+    "revenue": 265,
+    "savings": 32,
+    "closure_cost": 80,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T71",
+    "revenue": 330,
+    "savings": 32,
+    "closure_cost": 56,
+    "transfer_limit": 135
+  },
+  {
+    "id": "T72",
+    "revenue": 260,
+    "savings": 80,
+    "closure_cost": 92,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T73",
+    "revenue": 245,
+    "savings": 56,
+    "closure_cost": 116,
+    "transfer_limit": 105
+  },
+  {
+    "id": "T74",
+    "revenue": 230,
+    "savings": 76,
+    "closure_cost": 60,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T75",
+    "revenue": 225,
+    "savings": 44,
+    "closure_cost": 56,
+    "transfer_limit": 45
+  },
+  {
+    "id": "T76",
+    "revenue": 160,
+    "savings": 72,
+    "closure_cost": 128,
+    "transfer_limit": 40
+  },
+  {
+    "id": "T77",
+    "revenue": 295,
+    "savings": 60,
+    "closure_cost": 136,
+    "transfer_limit": 120
+  },
+  {
+    "id": "T78",
+    "revenue": 175,
+    "savings": 52,
+    "closure_cost": 56,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T79",
+    "revenue": 185,
+    "savings": 80,
+    "closure_cost": 112,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T80",
+    "revenue": 315,
+    "savings": 72,
+    "closure_cost": 120,
+    "transfer_limit": 65
+  },
+  {
+    "id": "T81",
+    "revenue": 330,
+    "savings": 36,
+    "closure_cost": 112,
+    "transfer_limit": 135
+  },
+  {
+    "id": "T82",
+    "revenue": 270,
+    "savings": 80,
+    "closure_cost": 140,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T83",
+    "revenue": 360,
+    "savings": 76,
+    "closure_cost": 80,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T84",
+    "revenue": 330,
+    "savings": 48,
+    "closure_cost": 104,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T85",
+    "revenue": 215,
+    "savings": 36,
+    "closure_cost": 120,
+    "transfer_limit": 60
+  },
+  {
+    "id": "T86",
+    "revenue": 215,
+    "savings": 32,
+    "closure_cost": 132,
+    "transfer_limit": 50
+  },
+  {
+    "id": "T87",
+    "revenue": 285,
+    "savings": 32,
+    "closure_cost": 132,
+    "transfer_limit": 95
+  },
+  {
+    "id": "T88",
+    "revenue": 330,
+    "savings": 44,
+    "closure_cost": 108,
+    "transfer_limit": 90
+  },
+  {
+    "id": "T89",
+    "revenue": 255,
+    "savings": 52,
+    "closure_cost": 96,
+    "transfer_limit": 80
+  },
+  {
+    "id": "T90",
+    "revenue": 360,
+    "savings": 68,
+    "closure_cost": 112,
+    "transfer_limit": 140
+  },
+  {
+    "id": "T91",
+    "revenue": 170,
+    "savings": 68,
+    "closure_cost": 92,
+    "transfer_limit": 40
+  },
+  {
+    "id": "T92",
+    "revenue": 360,
+    "savings": 72,
+    "closure_cost": 140,
+    "transfer_limit": 120
+  },
+  {
+    "id": "T93",
+    "revenue": 335,
+    "savings": 40,
+    "closure_cost": 60,
+    "transfer_limit": 75
+  },
+  {
+    "id": "T94",
+    "revenue": 335,
+    "savings": 72,
+    "closure_cost": 104,
+    "transfer_limit": 70
+  },
+  {
+    "id": "T95",
+    "revenue": 265,
+    "savings": 48,
+    "closure_cost": 100,
+    "transfer_limit": 100
+  },
+  {
+    "id": "T96",
+    "revenue": 325,
+    "savings": 56,
+    "closure_cost": 112,
+    "transfer_limit": 95
+  }
+]

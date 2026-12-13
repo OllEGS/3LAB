@@ -1,0 +1,622 @@
+Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8
+HiGHS: highs-ds for LP, scipy.milp for MILP, presolve=True, threads=1, mip_rel_gap=0
+
+=== base: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+Presolve : Reductions: rows 15(-0); columns 24(-0); elements 60(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         13     4.5962500000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 13
+Objective value     :  4.5962500000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+=== base: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+
+Solving MIP model with:
+   15 rows
+   24 cols (12 binary, 0 integer, 0 implied int., 12 continuous)
+   60 nonzeros
+MIP-Timing:     0.00045 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -925            inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   462.5           635               27.17%        0      0      0        12     0.0s
+ C       0       0         0   0.00%   545             630               13.49%       32      4      0        20     0.0s
+ L       0       0         0 100.00%   545             545                0.00%       32      4      0        20     0.0s
+         1       0         1 100.00%   545             545                0.00%       32      4      0        22     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      545
+  Dual bound        545
+  Gap               0%
+  P-D integral      0.000695898543134
+  Solution status   feasible
+                    545 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.01 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     22 (total)
+                    0 (strong br.)
+                    8 (separation)
+                    2 (heuristics)
+
+=== shortage: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 3e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+Presolve : Reductions: rows 15(-0); columns 24(-0); elements 60(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         13     4.5962500000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 13
+Objective value     :  4.5962500000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+=== shortage: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 3e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+
+Solving MIP model with:
+   15 rows
+   24 cols (12 binary, 0 integer, 0 implied int., 12 continuous)
+   60 nonzeros
+MIP-Timing:     0.00044 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -925            inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   462.5           630               26.59%        0      0      0        12     0.0s
+ H       0       0         0   0.00%   542.862069      615               11.73%       13      2      2        27     0.0s
+
+16.7% inactive integer columns, restarting
+Model after restart has 12 rows, 18 cols (9 bin., 0 int., 0 impl., 9 cont.), and 45 nonzeros
+
+         0       0         0   0.00%   542.862069      615               11.73%        2      0      0        32     0.0s
+         0       0         0   0.00%   542.862069      615               11.73%        2      2      4        40     0.0s
+ H       0       0         0   0.00%   584.1935387     615                5.01%       37      8     26        55     0.0s
+
+33.3% inactive integer columns, restarting
+Model after restart has 3 rows, 4 cols (1 bin., 0 int., 0 impl., 3 cont.), and 7 nonzeros
+
+         0       0         0   0.00%   585.3125        615                4.83%        0      0      0        62     0.0s
+         1       0         1 100.00%   615             615                0.00%        0      0      0        65     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      615
+  Dual bound        615
+  Gap               0%
+  P-D integral      0.000783125980405
+  Solution status   feasible
+                    615 (objective)
+                    0 (bound viol.)
+                    5.55111512313e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            0.01 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     65 (total)
+                    0 (strong br.)
+                    25 (separation)
+                    17 (heuristics)
+
+=== stress: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 3e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+Presolve : Reductions: rows 15(-0); columns 24(-0); elements 60(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         10     5.2112500000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  5.2112500000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+=== stress: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 3e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+
+Solving MIP model with:
+   15 rows
+   24 cols (12 binary, 0 integer, 0 implied int., 12 continuous)
+   60 nonzeros
+MIP-Timing:     0.00028 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -925            inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   525             inf                  inf        0      0      2        10     0.0s
+ R       0       0         0   0.00%   694.1176471     700                0.84%       31      5     12        26     0.0s
+         1       0         1 100.00%   700             700                0.00%       31      5     12        27     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      700
+  Dual bound        700
+  Gap               0%
+  P-D integral      1.83722552131e-06
+  Solution status   feasible
+                    700 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     27 (total)
+                    0 (strong br.)
+                    16 (separation)
+                    0 (heuristics)
+
+=== base: loose, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+06]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+Presolve : Reductions: rows 15(-0); columns 24(-0); elements 60(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         12     3.1362640357e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1362640357e+02
+Relative P-D gap    :  1.8124564199e-16
+HiGHS run time      :          0.00
+
+=== base: loose, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+06]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 1e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+15 rows, 24 cols, 60 nonzeros  0s
+15 rows, 24 cols, 60 nonzeros  0s
+
+Solving MIP model with:
+   15 rows
+   24 cols (12 binary, 0 integer, 0 implied int., 12 continuous)
+   60 nonzeros
+MIP-Timing:     0.00019 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -925            inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   462.5           635               27.17%        0      0      0        12     0.0s
+ C       0       0         0   0.00%   545             630               13.49%       32      4      0        20     0.0s
+ L       0       0         0 100.00%   545             545                0.00%       32      4      0        20     0.0s
+         1       0         1 100.00%   545             545                0.00%       32      4      0        22     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      545
+  Dual bound        545
+  Gap               0%
+  P-D integral      0.000554208868403
+  Solution status   feasible
+                    545 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     22 (total)
+                    0 (strong br.)
+                    8 (separation)
+                    2 (heuristics)
+
+=== base: aggregate, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 3e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+3 rows, 13 cols, 37 nonzeros  0s
+3 rows, 13 cols, 37 nonzeros  0s
+Presolve : Reductions: rows 3(-0); columns 13(-0); elements 37(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+          2     4.5962500000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 2
+Objective value     :  4.5962500000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+=== base: aggregate, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 3e+02]
+  RHS    [2e+02, 4e+02]
+Presolving model
+3 rows, 13 cols, 37 nonzeros  0s
+3 rows, 13 cols, 37 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   3 rows
+   13 cols (12 binary, 0 integer, 1 implied int., 0 continuous)
+   37 nonzeros
+MIP-Timing:     0.00016 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -300            inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   462.5           635               27.17%        0      0      0         2     0.0s
+ L       0       0         0 100.00%   545             545                0.00%       30      4      5         8     0.0s
+         1       0         1 100.00%   545             545                0.00%       30      4      5         8     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      545
+  Dual bound        545
+  Gap               0%
+  P-D integral      0.000259994231724
+  Solution status   feasible
+                    545 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     8 (total)
+                    0 (strong br.)
+                    6 (separation)
+                    0 (heuristics)
+
+=== scale_24: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [5e+02, 7e+02]
+Presolving model
+27 rows, 48 cols, 120 nonzeros  0s
+27 rows, 48 cols, 120 nonzeros  0s
+Presolve : Reductions: rows 27(-0); columns 48(-0); elements 120(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         26     9.9208333333e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 26
+Objective value     :  9.9208333333e+02
+Relative P-D gap    :  2.2918808109e-16
+HiGHS run time      :          0.00
+
+=== scale_24: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [5e+02, 7e+02]
+Presolving model
+27 rows, 48 cols, 120 nonzeros  0s
+27 rows, 48 cols, 120 nonzeros  0s
+
+Solving MIP model with:
+   27 rows
+   48 cols (24 binary, 0 integer, 0 implied int., 24 continuous)
+   120 nonzeros
+MIP-Timing:     0.00024 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -1920           inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   997.5           1095               8.90%        0      0      0        25     0.0s
+
+20.8% inactive integer columns, restarting
+Model after restart has 22 rows, 38 cols (19 bin., 0 int., 0 impl., 19 cont.), and 95 nonzeros
+
+MIP-Timing:     0.00091 - starting analytic centre calculation
+         0       0         0   0.00%   997.5           1095               8.90%        0      0      0        25     0.0s
+         0       0         0   0.00%   997.5           1095               8.90%        0      0      0        25     0.0s
+ L       0       0         0 100.00%   1025            1025               0.00%       47      6     10        38     0.0s
+         1       0         1 100.00%   1025            1025               0.00%       47      6     10        41     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      1025
+  Dual bound        1025
+  Gap               0%
+  P-D integral      0.000220917787466
+  Solution status   feasible
+                    1025 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     41 (total)
+                    0 (strong br.)
+                    13 (separation)
+                    3 (heuristics)
+
+=== scale_48: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [9e+02, 1e+03]
+Presolving model
+51 rows, 96 cols, 240 nonzeros  0s
+51 rows, 96 cols, 240 nonzeros  0s
+Presolve : Reductions: rows 51(-0); columns 96(-0); elements 240(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         48     1.9050000000e+03 Pr: 0(0); Du: 0(1.11022e-16) 0s
+Model status        : Optimal
+Simplex   iterations: 48
+Objective value     :  1.9050000000e+03
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+=== scale_48: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [9e+02, 1e+03]
+Presolving model
+51 rows, 96 cols, 240 nonzeros  0s
+51 rows, 96 cols, 240 nonzeros  0s
+
+Solving MIP model with:
+   51 rows
+   96 cols (48 binary, 0 integer, 0 implied int., 48 continuous)
+   240 nonzeros
+MIP-Timing:     0.00047 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -3880           inf                  inf        0      0      0         0     0.0s
+ T       0       0         0   0.00%   -3880           1905             303.67%        0      0      0        48     0.0s
+         1       0         1 100.00%   1905            1905               0.00%        0      0      0        48     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      1905
+  Dual bound        1905
+  Gap               0%
+  P-D integral      3.40287766744e-05
+  Solution status   feasible
+                    1905 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     48 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+=== scale_96: tight, LP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [2e+03, 3e+03]
+Presolving model
+99 rows, 192 cols, 480 nonzeros  0s
+99 rows, 192 cols, 480 nonzeros  0s
+Presolve : Reductions: rows 99(-0); columns 192(-0); elements 480(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+         93     3.8073529412e+03 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 93
+Objective value     :  3.8073529412e+03
+Relative P-D gap    :  2.3887848482e-16
+HiGHS run time      :          0.00
+
+=== scale_96: tight, MILP ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 2e+02]
+  Cost   [1e+00, 4e+02]
+  Bound  [1e+00, 2e+02]
+  RHS    [2e+03, 3e+03]
+Presolving model
+99 rows, 192 cols, 480 nonzeros  0s
+99 rows, 192 cols, 480 nonzeros  0s
+
+Solving MIP model with:
+   99 rows
+   192 cols (96 binary, 0 integer, 0 implied int., 96 continuous)
+   480 nonzeros
+MIP-Timing:     0.00061 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -7795           inf                  inf        0      0      0         0     0.0s
+ R       0       0         0   0.00%   3807.352941     3900               2.38%        0      0      0        95     0.0s
+
+22.9% inactive integer columns, restarting
+Model after restart has 77 rows, 148 cols (74 bin., 0 int., 0 impl., 74 cont.), and 370 nonzeros
+
+MIP-Timing:      0.0028 - starting analytic centre calculation
+         0       0         0   0.00%   3807.352941     3900               2.38%        0      0      0        95     0.0s
+         0       0         0   0.00%   3807.352941     3900               2.38%        0      0      0        95     0.0s
+ L       0       0         0   0.00%   3817.96945      3820               0.05%      387     19     85       133     0.1s
+         1       0         1 100.00%   3820            3820               0.00%      425     18     89       249     0.1s
+
+Solving report
+  Status            Optimal
+  Primal bound      3820
+  Dual bound        3820
+  Gap               0%
+  P-D integral      0.00106209379719
+  Solution status   feasible
+                    3820 (objective)
+                    0 (bound viol.)
+                    1.06770148278e-12 (int. viol.)
+                    0 (row viol.)
+  Timing            0.05 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 3
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     249 (total)
+                    0 (strong br.)
+                    41 (separation)
+                    106 (heuristics)

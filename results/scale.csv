@@ -1,0 +1,5 @@
+﻿stores,formulation,variables,rows_excluding_bounds,lp_status,milp_status,lp_loss,milp_loss,integrality_gap,integrality_gap_percent,mip_dual_bound_end,mip_end_gap,mip_nodes,repeats,lp_median_ms,milp_median_ms
+12,tight,24,15,optimal,optimal,459.625,545.0,85.375,15.6651376146789,545.0,0.0,1,11,1.66634,3.912141
+24,tight,48,27,optimal,optimal,992.0833333333335,1025.0,32.916666666666515,3.2113821138211236,1025.0,0.0,1,11,2.093147,6.534957
+48,tight,96,51,optimal,optimal,1905.0,1905.0,0.0,0.0,1905.0,0.0,1,11,2.087058,2.239542
+96,tight,192,99,optimal,optimal,3807.3529411764703,3819.9999999999895,12.647058823519274,0.3310748383120238,3819.9999999999895,0.0,1,11,3.358257,53.342019
